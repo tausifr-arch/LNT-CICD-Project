@@ -16,6 +16,10 @@ jobs:
 
       - name: Check project files
         run: |
+          pwd
+          ls -la
+          find . -maxdepth 3 -type f
           test -f index.html
           test -f style.css
           echo "All project files found!"
+
