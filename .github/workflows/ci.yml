@@ -22,4 +22,3 @@ jobs:
           test -f index.html
           test -f style.css
           echo "All project files found!"
-
